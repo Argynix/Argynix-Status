@@ -6,8 +6,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 230,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 300,
    "code": 200,
    "detail": "",
    "issue": null
@@ -18,8 +18,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 310,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 314,
    "code": 200,
    "detail": "",
    "issue": null
@@ -30,8 +30,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 318,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 330,
    "code": 200,
    "detail": "",
    "issue": null
@@ -42,8 +42,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 145,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 304,
    "code": 200,
    "detail": "",
    "issue": null
@@ -54,23 +54,23 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 265,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 232,
    "code": 0,
-   "detail": "soonest expiry in 39 days",
+   "detail": "soonest expiry in 38 days",
    "issue": null
   },
   "ops": {
    "name": "Backups and server health",
    "internal": true,
-   "state": "down",
-   "fails": 10,
-   "since": "2026-12-01T11:04:18.971Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 121,
-   "code": 503,
-   "detail": "HTTP 503",
-   "issue": 14
+   "state": "up",
+   "fails": 0,
+   "since": "2026-12-06T10:47:18.719Z",
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 100,
+   "code": 200,
+   "detail": "",
+   "issue": null
   },
   "mqtt": {
    "name": "Device connections",
@@ -78,8 +78,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 194,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 216,
    "code": 0,
    "detail": "connected; certificate 56 days",
    "issue": null
@@ -90,12 +90,12 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-16T05:49:27.541Z",
-   "checked": "2026-12-06T02:31:53.512Z",
-   "ms": 198,
+   "checked": "2026-12-06T10:47:18.719Z",
+   "ms": 199,
    "code": 200,
    "detail": "",
    "issue": null
   }
  },
- "updated": "2026-12-06T02:31:53.512Z"
+ "updated": "2026-12-06T10:47:18.719Z"
 }
