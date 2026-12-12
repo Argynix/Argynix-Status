@@ -6,8 +6,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 303,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 378,
    "code": 200,
    "detail": "",
    "issue": null
@@ -18,8 +18,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 419,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 322,
    "code": 200,
    "detail": "",
    "issue": null
@@ -30,8 +30,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 387,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 291,
    "code": 200,
    "detail": "",
    "issue": null
@@ -42,8 +42,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 358,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 206,
    "code": 200,
    "detail": "",
    "issue": null
@@ -54,20 +54,20 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 299,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 196,
    "code": 0,
-   "detail": "soonest expiry in 33 days",
+   "detail": "soonest expiry in 32 days",
    "issue": null
   },
   "ops": {
    "name": "Backups and server health",
    "internal": true,
    "state": "down",
-   "fails": 5,
+   "fails": 6,
    "since": "2026-12-09T18:30:59.990Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 125,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 92,
    "code": 503,
    "detail": "HTTP 503",
    "issue": 15
@@ -78,10 +78,10 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 264,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 227,
    "code": 0,
-   "detail": "connected; certificate 50 days",
+   "detail": "connected; certificate 49 days",
    "issue": null
   },
   "shop": {
@@ -90,12 +90,12 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-16T05:49:27.541Z",
-   "checked": "2026-12-12T07:53:54.079Z",
-   "ms": 238,
+   "checked": "2026-12-12T23:33:38.894Z",
+   "ms": 198,
    "code": 200,
    "detail": "",
    "issue": null
   }
  },
- "updated": "2026-12-12T07:53:54.079Z"
+ "updated": "2026-12-12T23:33:38.894Z"
 }
