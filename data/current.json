@@ -6,8 +6,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 338,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 515,
    "code": 200,
    "detail": "",
    "issue": null
@@ -18,8 +18,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 315,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 494,
    "code": 200,
    "detail": "",
    "issue": null
@@ -30,8 +30,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 286,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 493,
    "code": 200,
    "detail": "",
    "issue": null
@@ -42,8 +42,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 328,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 340,
    "code": 200,
    "detail": "",
    "issue": null
@@ -54,8 +54,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 249,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 323,
    "code": 0,
    "detail": "soonest expiry in 37 days",
    "issue": null
@@ -64,10 +64,10 @@
    "name": "Backups and server health",
    "internal": true,
    "state": "down",
-   "fails": 15,
+   "fails": 16,
    "since": "2026-12-09T18:30:59.990Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 90,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 147,
    "code": 503,
    "detail": "HTTP 503",
    "issue": 15
@@ -78,10 +78,10 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 197,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 330,
    "code": 0,
-   "detail": "connected; certificate 45 days",
+   "detail": "connected; certificate 44 days",
    "issue": null
   },
   "shop": {
@@ -90,12 +90,12 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-16T05:49:27.541Z",
-   "checked": "2026-12-17T10:21:44.396Z",
-   "ms": 292,
+   "checked": "2026-12-17T16:44:21.140Z",
+   "ms": 410,
    "code": 200,
    "detail": "",
    "issue": null
   }
  },
- "updated": "2026-12-17T10:21:44.396Z"
+ "updated": "2026-12-17T16:44:21.140Z"
 }
