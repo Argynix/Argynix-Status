@@ -6,8 +6,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 328,
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 388,
    "code": 200,
    "detail": "",
    "issue": null
@@ -15,26 +15,26 @@
   "api": {
    "name": "Connect API",
    "internal": false,
-   "state": "up",
-   "fails": 1,
-   "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 10234,
+   "state": "down",
+   "fails": 2,
+   "since": "2026-12-20T05:43:18.155Z",
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 10137,
    "code": 0,
    "detail": "UND_ERR_CONNECT_TIMEOUT",
-   "issue": null
+   "issue": 19
   },
   "devices": {
    "name": "Device cloud",
    "internal": false,
-   "state": "up",
-   "fails": 1,
-   "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-20T00:47:38.727Z",
+   "state": "down",
+   "fails": 2,
+   "since": "2026-12-20T05:43:18.155Z",
+   "checked": "2026-12-20T05:43:18.155Z",
    "ms": 10491,
    "code": 0,
    "detail": "UND_ERR_CONNECT_TIMEOUT",
-   "issue": null
+   "issue": 20
   },
   "site": {
    "name": "argynix.com",
@@ -42,8 +42,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 266,
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 412,
    "code": 200,
    "detail": "",
    "issue": null
@@ -51,23 +51,23 @@
   "tls": {
    "name": "Certificates",
    "internal": true,
-   "state": "up",
-   "fails": 1,
-   "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 15013,
+   "state": "down",
+   "fails": 2,
+   "since": "2026-12-20T05:43:18.155Z",
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 15055,
    "code": 0,
    "detail": "api.argynix.com: no certificate; tb.argynix.com: no certificate; tb.argynix.com:28883: no certificate",
-   "issue": null
+   "issue": 22
   },
   "ops": {
    "name": "Backups and server health",
    "internal": true,
    "state": "down",
-   "fails": 1,
+   "fails": 2,
    "since": "2026-12-20T00:47:38.727Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 10003,
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 10270,
    "code": 0,
    "detail": "UND_ERR_CONNECT_TIMEOUT",
    "issue": 18
@@ -75,14 +75,14 @@
   "mqtt": {
    "name": "Device connections",
    "internal": false,
-   "state": "up",
-   "fails": 1,
-   "since": "2026-10-27T20:42:40.448Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 15013,
+   "state": "down",
+   "fails": 2,
+   "since": "2026-12-20T05:43:18.155Z",
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 15077,
    "code": 0,
    "detail": "no answer in 15 s",
-   "issue": null
+   "issue": 21
   },
   "shop": {
    "name": "Shop",
@@ -90,12 +90,12 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-16T05:49:27.541Z",
-   "checked": "2026-12-20T00:47:38.727Z",
-   "ms": 224,
+   "checked": "2026-12-20T05:43:18.155Z",
+   "ms": 307,
    "code": 200,
    "detail": "",
    "issue": null
   }
  },
- "updated": "2026-12-20T00:47:38.727Z"
+ "updated": "2026-12-20T05:43:18.155Z"
 }
