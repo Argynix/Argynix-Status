@@ -3,7 +3,7 @@
   "check": "ops",
   "name": "Backups and server health",
   "start": "2026-12-27T09:01:40.463Z",
-  "end": null,
+  "end": "2026-12-27T15:59:52.639Z",
   "detail": "UND_ERR_CONNECT_TIMEOUT",
   "issue": 27
  },
