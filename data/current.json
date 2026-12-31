@@ -6,8 +6,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 514,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 827,
    "code": 200,
    "detail": "",
    "issue": null
@@ -18,8 +18,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-12-20T11:12:37.961Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 618,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 774,
    "code": 200,
    "detail": "",
    "issue": null
@@ -30,8 +30,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-12-20T11:12:37.961Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 612,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 781,
    "code": 200,
    "detail": "",
    "issue": null
@@ -42,8 +42,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-09-27T10:25:36.654Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 208,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 339,
    "code": 200,
    "detail": "",
    "issue": null
@@ -54,8 +54,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-12-20T11:12:37.961Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 462,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 543,
    "code": 0,
    "detail": "soonest expiry in 41 days",
    "issue": null
@@ -66,8 +66,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-12-27T15:59:52.639Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 196,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 243,
    "code": 200,
    "detail": "",
    "issue": null
@@ -78,8 +78,8 @@
    "state": "up",
    "fails": 0,
    "since": "2026-12-20T11:12:37.961Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 441,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 534,
    "code": 0,
    "detail": "connected; certificate 77 days",
    "issue": null
@@ -90,12 +90,12 @@
    "state": "up",
    "fails": 0,
    "since": "2026-10-16T05:49:27.541Z",
-   "checked": "2026-12-30T22:53:36.332Z",
-   "ms": 239,
+   "checked": "2026-12-31T03:15:55.375Z",
+   "ms": 298,
    "code": 200,
    "detail": "",
    "issue": null
   }
  },
- "updated": "2026-12-30T22:53:36.332Z"
+ "updated": "2026-12-31T03:15:55.375Z"
 }
